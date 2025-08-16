@@ -1,0 +1,44 @@
+﻿*********************PHẦN NÂNG CAO UP LOAD TEAM DỰ ÁN**************
+
+**** CÁC LỆNH TỔNG HỢP
+   -  Git Status: kiểm tra trạng thái
+   -  Git branch <branchname>: tạo branch nhánh phụ
+     or có thể gõ: git checkout -b <branchname>
+
+   -  Git branch:  xem có bao nhiêu branch hiện hữu 
+   -  Git checkout <branchname>: chuyển đến nhánh branch mong muốn
+   -  Git branch -d <branchname>: xóa branch--> lưu ý cần thoát khỏi nhánh branch cần xóa trc khi thực hiện lệnh xóa branch mong muốn
+   -  Git merge <branchname>: gộp branch vào branch--> lưu ý muốn gộp branch nhánh phụ vào chính thì cần thoát khỏi branch nhánh phụ, vào branch nhánh chính sau đó mơi thực hiện lệnh gộp merge branch.
+
+****TẠO NHÁNH 
+    - Git branch <branchname>: tạo branch
+    or Git checkout -b <branchname>.
+    
+     --> khi làm dự án chúng có nhiều nhánh cần dùng git fetch để update cac nhánh rồi mới chọn nhánh
+   -lệnh: git fetch origin;
+
+****LÀM VIỆC TEAM ( ÚP CODE DỰ ÁN CỦA TEAM)
+    -b1/ nhấn vào nhánh forrk trên dự án của team ( liên kết để gộp nhánh prject của team về project của mình)
+    -b2/ mở và tải nhánh code vừa folk ( tiến hành tải và ghi đọc bt)
+    -b3/ upload code project lên như các bước trên
+    -b4/ tiến hành gửi yêu cầu gộp code vào dự án team
+      + bấm pull request
+      + nhấn new pull request
+      + create pull request
+      + 
+------> đợi chủ prject đồng ý là gộp code bình thường
+
+**** GỘP NHÁNH LẠI VS NHAU
+  - Git merge <branchname>: cần thoát khỏi branch cần gộp trc khi thực hiện lệnh merge.
+---> lưu ý nên merge khi đã chắc ăn và gần cúi dự án tránh lỗi code
+---> nếu bị lỗi thì dùng lệnh git pull về máy sau đó xóa các ký tự lạ giữ lại phần cần lấy và merge bình thường.
+
+
+*****MỞ NHANH VS CODE
+- gõ code or code .
+
+
+
+*********************************************XỬ LÝ LÕI TIẾN TRÌNH CHẠY TRONG GIT********************
+ - LÊNH: rm -f .git/index.lock
+---> GIẢI THÍCH: Thông báo lỗi cho biết rằng một tiến trình Git khác đang chạy trong repository, có thể là một trình soạn thảo đang mở bởi git commit. Bạn cần đảm bảo tất cả các tiến trình Git đã kết thúc trước khi thực hiện lại lệnh git add .. Nếu lỗi vẫn tiếp tục xảy ra, có thể một tiến trình Git đã bị đình địch trong repository trước đó, bạn cần xóa file index.lock trong thư mục .git để tiếp tục. Bạn có thể sử dụng lệnh sau để xóa file này:
